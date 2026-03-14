@@ -1,0 +1,7 @@
+flask
+flask-sqlalchemy
+werkzeug
+qrcode[pil]
+gunicorn
+serverless-wsgi
+psycopg2-binary
